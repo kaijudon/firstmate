@@ -17,3 +17,4 @@ run() {  # <label> <reason>
 run first-sight 'stale: lab:fm-held (task=held)'
 run parked-recheck 'stale: lab:fm-held (paused 23s, awaiting external - declared pause, rechecked on a long cadence not a wedge; confirm the wait still holds) task=held'
 run adversarial-bare-suffix 'stale: lab:fm-held task=held'
+run first-sight-with-dialog 'stale: lab:fm-held (task=held, blocked-on-prompt: Claude background-task exit picker)'

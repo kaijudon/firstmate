@@ -1,15 +1,20 @@
-~/.no-mistakes/evidence/01M8AWBB6NEQ7QNYR7JPYJ93W5/drive-daemon.sh: line 13: /tmp/fm-daemon-drive.oiRFZ2/first-sight/state/.subsuper-escalations: No such file or directory
+~/.no-mistakes/evidence/01M8ZVMMZEYWT9HX19JHKQZN50/drive-daemon.sh: line 13: /tmp/fm-daemon-drive.wEOAIa/first-sight/state/.subsuper-escalations: No such file or directory
 [first-sight]
   wake: stale: lab:fm-held (task=held)
   pause marker recorded: yes | wedge marker kept: no | escalations: 0 bytes
-  daemon log: [2026-11-26T11:12:56+0800] self-handle (paused): stale: lab:fm-held (task=held) -> paused (awaiting external), rechecked on a long cadence: paused: awaiting the vendor rate-limit reset|
-~/.no-mistakes/evidence/01M8AWBB6NEQ7QNYR7JPYJ93W5/drive-daemon.sh: line 13: /tmp/fm-daemon-drive.oiRFZ2/parked-recheck/state/.subsuper-escalations: No such file or directory
+  daemon log: [2026-12-04T14:27:58+0800] self-handle (paused): stale: lab:fm-held (task=held) -> paused (awaiting external), rechecked on a long cadence: paused: awaiting the vendor rate-limit reset|
+~/.no-mistakes/evidence/01M8ZVMMZEYWT9HX19JHKQZN50/drive-daemon.sh: line 13: /tmp/fm-daemon-drive.wEOAIa/parked-recheck/state/.subsuper-escalations: No such file or directory
 [parked-recheck]
   wake: stale: lab:fm-held (paused 23s, awaiting external - declared pause, rechecked on a long cadence not a wedge; confirm the wait still holds) task=held
   pause marker recorded: yes | wedge marker kept: no | escalations: 0 bytes
-  daemon log: [2026-11-26T11:12:56+0800] self-handle (paused): stale: lab:fm-held (paused 23s, awaiting external - declared pause, rechecked on a long cadence not a wedge; confirm the wait still holds) task=held -> paused (awaiting external), rechecked on a long cadence: paused: awaiting the vendor rate-limit reset|
-~/.no-mistakes/evidence/01M8AWBB6NEQ7QNYR7JPYJ93W5/drive-daemon.sh: line 13: /tmp/fm-daemon-drive.oiRFZ2/adversarial-bare-suffix/state/.subsuper-escalations: No such file or directory
+  daemon log: [2026-12-04T14:27:58+0800] self-handle (paused): stale: lab:fm-held (paused 23s, awaiting external - declared pause, rechecked on a long cadence not a wedge; confirm the wait still holds) task=held -> paused (awaiting external), rechecked on a long cadence: paused: awaiting the vendor rate-limit reset|
+~/.no-mistakes/evidence/01M8ZVMMZEYWT9HX19JHKQZN50/drive-daemon.sh: line 13: /tmp/fm-daemon-drive.wEOAIa/adversarial-bare-suffix/state/.subsuper-escalations: No such file or directory
 [adversarial-bare-suffix]
   wake: stale: lab:fm-held task=held
   pause marker recorded: NO | wedge marker kept: YES | escalations: 0 bytes
-  daemon log: [2026-11-26T11:12:56+0800] self-handle: stale: lab:fm-held task=held -> transient stale (lab:fm-held task=held): no status|
+  daemon log: [2026-12-04T14:27:58+0800] self-handle: stale: lab:fm-held task=held -> transient stale (lab:fm-held task=held): no status|
+~/.no-mistakes/evidence/01M8ZVMMZEYWT9HX19JHKQZN50/drive-daemon.sh: line 13: /tmp/fm-daemon-drive.wEOAIa/first-sight-with-dialog/state/.subsuper-escalations: No such file or directory
+[first-sight-with-dialog]
+  wake: stale: lab:fm-held (task=held, blocked-on-prompt: Claude background-task exit picker)
+  pause marker recorded: yes | wedge marker kept: no | escalations: 0 bytes
+  daemon log: [2026-12-04T14:27:58+0800] self-handle (paused): stale: lab:fm-held (task=held, blocked-on-prompt: Claude background-task exit picker) -> paused (awaiting external), rechecked on a long cadence: paused: awaiting the vendor rate-limit reset|
