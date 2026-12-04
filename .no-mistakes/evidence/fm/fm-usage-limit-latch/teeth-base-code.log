@@ -1,0 +1,22 @@
+== base 01ad11c8 bin, new tests ==
+1..2
+not ok - a usage-limit turn must hand the wake back with that reason
+--- /tmp/fm-supervision-host.32afcI/away-usage-limit/host.out ---
+watcher: started pid=972726 (beacon fresh)
+signal: /tmp/fm-supervision-host.32afcI/away-usage-limit/state/demo.status
+supervision-host: the away session could not take this wake: the engine turn failed (exit 1); this wake is yours
+park exit=1
+not ok - the failures section did not name the latch, its time, and the window's engine errors (missing: '  - the supervision session latched at 2026-12-04T07:21:41Z after 2 consecutive engine errors and paused away supervision (at least 2 engine error(s) in the window, last cooldown 300s)')
+--- output ---
+Tried and failed, or could not be fixed:
+  - the supervision session latched at 2026-12-04T07:21:41Z after 2 consecutive engine errors and paused away supervision (at least 3 engine error(s) in the window, last cooldown 300s); still paused at return: every wake reaches main until 2026-12-04T07:26:41Z, then one wake probes the engine again
+Landed, cleanup due:
+afk exit=1
+== base 01ad11c8 bin, mid-turn limit test ==
+1..1
+not ok - a usage limit after a report must hand the wake back as a usage limit
+--- /tmp/fm-supervision-host.dWWZnY/away-usage-limit-report/host.out ---
+watcher: started pid=992014 (beacon fresh)
+signal: /tmp/fm-supervision-host.dWWZnY/away-usage-limit-report/state/demo.status
+supervision-host: the away session could not take this wake: the engine turn failed (exit 1); this wake is yours
+exit=1

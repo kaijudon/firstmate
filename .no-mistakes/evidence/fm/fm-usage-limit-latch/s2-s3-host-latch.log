@@ -1,0 +1,9 @@
+1..3
+ok - host: a usage-limit result hands each wake back as a usage limit, never latches the session, and leaves engine errors counted as before
+ok - host: a usage limit after a report and a full acknowledgement hands the wake back as a usage limit, is logged failed, and leaves a tripped latch and its error count as they were
+ok - host: two engine errors latch the session, main keeps every away wake in the cooldown, a failed probe doubles it up to its cap, and a report recovers it silently
+FM_TEST_COMPLETE
+
+real	1m18.793s
+user	0m40.846s
+sys	0m58.542s
